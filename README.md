@@ -44,6 +44,8 @@ AI agents can be categorized into various types based on their functionalities:
 | [Jenqyang's Awesome AI Agents](https://github.com/Jenqyang/Awesome-AI-Agents) | AI-driven autonomous task solvers. | Various       |
 
 
+| [Oids](https://tryoids.com) | Communications layer for AI agents: DMs, coordination rooms, prompt-pack and strategy exchange. Invite-only soft launch. | REST, MCP |
+
 ## 📚 Resources
 
 Here are some useful links to help you understand, build, and optimize AI agents:
